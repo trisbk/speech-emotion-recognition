@@ -1,0 +1,89 @@
+feature,short name,mean F (training speakers),SD F,times selected (of 6)
+alphaRatioV_sma3nz_amean,alphaRatioV mean,209.11901964019083,21.42136752855563,6
+hammarbergIndexV_sma3nz_amean,hammarbergIndexV mean,201.90079119998703,25.984701884836475,6
+F0semitoneFrom27.5Hz_sma3nz_percentile80.0,F0 p80,152.7776685383688,21.177431170408525,6
+logRelF0-H1-A3_sma3nz_amean,H1-A3 mean,133.52407945131208,12.386642456166548,6
+F0semitoneFrom27.5Hz_sma3nz_amean,F0 mean,127.67749328764033,16.78635030587114,6
+mfcc2V_sma3nz_amean,mfcc2V mean,126.90965014152216,13.585634722247514,6
+mfcc1V_sma3nz_amean,mfcc1V mean,113.22317981102385,12.479601189714144,6
+mfcc2_sma3_amean,mfcc2 mean,111.1591986154993,8.646537425936463,6
+F0semitoneFrom27.5Hz_sma3nz_percentile50.0,F0 p50,110.05279605881827,16.24292050154852,6
+F0semitoneFrom27.5Hz_sma3nz_percentile20.0,F0 p20,93.54911511636853,12.743637942617175,6
+mfcc3V_sma3nz_amean,mfcc3V mean,68.38118400234119,9.673838392400787,6
+F3amplitudeLogRelF0_sma3nz_stddevNorm,F3 amplitude CV,64.66418664228995,7.027626181602898,6
+slopeV0-500_sma3nz_amean,slopeV0-500 mean,63.35206802512254,19.030389105164566,5
+F0semitoneFrom27.5Hz_sma3nz_pctlrange0-2,F0 range p20-p80,60.60985248358323,6.531184077268347,6
+mfcc4V_sma3nz_amean,mfcc4V mean,58.16275660435585,7.7911837856291575,6
+mfcc3_sma3_amean,mfcc3 mean,56.95516914845436,8.003307399400272,6
+F1frequency_sma3nz_amean,F1frequency mean,52.688166067652865,3.6717972335603926,6
+mfcc1_sma3_amean,mfcc1 mean,51.05177934192025,7.520851511866513,5
+F2amplitudeLogRelF0_sma3nz_stddevNorm,F2 amplitude CV,50.325005161099654,6.218061913140833,4
+mfcc4_sma3_amean,mfcc4 mean,48.97441323795687,6.706493034415557,5
+HNRdBACF_sma3nz_amean,HNRdBACF mean,48.38227188408024,4.776800980886119,3
+HNRdBACF_sma3nz_stddevNorm,HNRdBACF CV,47.118143356561006,2.600391203498593,5
+loudness_sma3_meanRisingSlope,loudness rise slope,42.217860266741724,8.342483135755085,3
+F3amplitudeLogRelF0_sma3nz_amean,F3 amplitude mean,40.37255267646439,5.803652440168837,3
+shimmerLocaldB_sma3nz_stddevNorm,shimmerLocaldB CV,38.38724294835066,5.0429815636881585,3
+hammarbergIndexV_sma3nz_stddevNorm,hammarbergIndexV CV,37.09182748711103,5.173219547697569,4
+F2amplitudeLogRelF0_sma3nz_amean,F2 amplitude mean,36.57959614968443,5.788197663406312,3
+StddevUnvoicedSegmentLength,StddevUnvoicedSegmentLength,35.238795308076455,6.0425556212861125,3
+F1bandwidth_sma3nz_amean,F1bandwidth mean,34.25589101534986,4.263695832928691,3
+slopeV500-1500_sma3nz_amean,slopeV500-1500 mean,33.15806721205454,8.243174331891291,4
+spectralFluxV_sma3nz_stddevNorm,spectralFluxV CV,32.62965333292936,4.144658154313612,3
+jitterLocal_sma3nz_amean,jitterLocal mean,29.20826688672422,1.6088367161286088,3
+hammarbergIndexUV_sma3nz_amean,hammarbergIndexUV mean,28.943404302696127,4.356947246563095,3
+MeanUnvoicedSegmentLength,MeanUnvoicedSegmentLength,28.769342701402405,4.749819349347652,3
+slopeUV0-500_sma3nz_amean,slopeUV0-500 mean,28.500564018406347,13.005573090084988,4
+alphaRatioUV_sma3nz_amean,alphaRatioUV mean,28.484655250727513,3.35689745553821,3
+logRelF0-H1-A3_sma3nz_stddevNorm,H1-A3 CV,28.142619738909406,2.9585241010374905,3
+loudnessPeaksPerSec,loudnessPeaksPerSec,24.066466242061924,6.288003345047059,3
+loudness_sma3_meanFallingSlope,loudness fall slope,23.9618963224291,4.096340662130029,3
+F2frequency_sma3nz_amean,F2frequency mean,23.26011669120859,1.168122185153837,3
+F1amplitudeLogRelF0_sma3nz_stddevNorm,F1 amplitude CV,21.323912061753635,3.1816323159687108,2
+alphaRatioV_sma3nz_stddevNorm,alphaRatioV CV,20.90470544623446,5.45379800801114,2
+loudness_sma3_stddevRisingSlope,loudness rise slope SD,20.394882743270898,3.155043313394506,2
+spectralFlux_sma3_amean,spectralFlux mean,19.368657959168797,3.4774039246206034,2
+mfcc1V_sma3nz_stddevNorm,mfcc1V CV,19.04920535650955,4.785793329879155,2
+logRelF0-H1-H2_sma3nz_amean,H1-H2 mean,17.80239152946778,2.866630512367826,2
+loudness_sma3_percentile80.0,loudness p80,17.056910391010287,3.570869443170605,2
+loudness_sma3_amean,loudness mean,17.03371006974617,4.152802090616559,2
+spectralFluxV_sma3nz_amean,spectralFluxV mean,16.67873354689775,2.6890914051390813,2
+shimmerLocaldB_sma3nz_amean,shimmerLocaldB mean,16.290663368223235,2.3412652365312154,2
+VoicedSegmentsPerSec,VoicedSegmentsPerSec,16.26192759696289,2.9194048738105542,2
+jitterLocal_sma3nz_stddevNorm,jitterLocal CV,15.639777166160469,2.255480307587156,2
+F1amplitudeLogRelF0_sma3nz_amean,F1 amplitude mean,15.283155051532331,2.788141729830073,2
+F1frequency_sma3nz_stddevNorm,F1frequency CV,15.202936062184735,4.298529848958332,2
+loudness_sma3_pctlrange0-2,loudness range p20-p80,14.938922500673518,2.8131550499926354,2
+StddevVoicedSegmentLengthSec,StddevVoicedSegmentLengthSec,13.46060927843252,1.2099366488066488,2
+F3frequency_sma3nz_stddevNorm,F3frequency CV,13.356797030183314,3.813007429816337,2
+equivalentSoundLevel_dBp,equivalentSoundLevel_dBp,13.06053818536816,4.245516044468053,2
+F0semitoneFrom27.5Hz_sma3nz_stddevNorm,F0 CV,13.04306696062821,2.326130205456006,2
+F2frequency_sma3nz_stddevNorm,F2frequency CV,12.669369330876442,2.560518255685504,2
+spectralFlux_sma3_stddevNorm,spectralFlux CV,11.613409302406987,5.0274757433237545,2
+loudness_sma3_stddevFallingSlope,loudness fall slope SD,11.393370826764523,1.9808581526208897,2
+F1bandwidth_sma3nz_stddevNorm,F1bandwidth CV,11.0260255959494,1.3916697378160308,2
+MeanVoicedSegmentLengthSec,MeanVoicedSegmentLengthSec,10.31520800526369,1.319199233329184,2
+F2bandwidth_sma3nz_stddevNorm,F2bandwidth CV,10.08323741976141,2.0530374643397824,2
+loudness_sma3_stddevNorm,loudness CV,9.063011683239504,2.5548543151098935,2
+loudness_sma3_percentile20.0,loudness p20,8.21793736852989,2.7590830791040695,2
+F2bandwidth_sma3nz_amean,F2bandwidth mean,8.015964242292572,1.622866549143895,2
+spectralFluxUV_sma3nz_amean,spectralFluxUV mean,7.693952280854262,1.9747889989601908,2
+mfcc1_sma3_stddevNorm,mfcc1 CV,7.501584261204983,1.6262189514687562,2
+loudness_sma3_percentile50.0,loudness p50,6.449256185566019,2.4720445869403957,2
+F3frequency_sma3nz_amean,F3frequency mean,4.76732214915674,1.5676575306179654,2
+mfcc4_sma3_stddevNorm,mfcc4 CV,4.474249046893098,1.5360305965507548,2
+slopeV500-1500_sma3nz_stddevNorm,slopeV500-1500 CV,3.501193767780967,0.9452537759471661,2
+mfcc3V_sma3nz_stddevNorm,mfcc3V CV,2.7667222613561395,0.5822870197458636,2
+logRelF0-H1-H2_sma3nz_stddevNorm,H1-H2 CV,2.6809811858314667,0.976126538614363,2
+slopeUV500-1500_sma3nz_amean,slopeUV500-1500 mean,2.5211948397052004,1.5039580907233825,2
+F3bandwidth_sma3nz_amean,F3bandwidth mean,2.4239178455386337,1.4673222073557837,2
+F0semitoneFrom27.5Hz_sma3nz_meanFallingSlope,F0 fall slope,1.9793812838028988,0.40830908146740164,2
+F0semitoneFrom27.5Hz_sma3nz_meanRisingSlope,F0 rise slope,1.6720104893496972,0.5731069248400221,2
+F0semitoneFrom27.5Hz_sma3nz_stddevFallingSlope,F0 fall slope SD,1.3684596732739658,0.34988233071522035,2
+mfcc4V_sma3nz_stddevNorm,mfcc4V CV,1.3037773210529788,0.7772015597111805,2
+F0semitoneFrom27.5Hz_sma3nz_stddevRisingSlope,F0 rise slope SD,1.188874853113883,0.42873842188501543,2
+F3bandwidth_sma3nz_stddevNorm,F3bandwidth CV,0.8691407387953006,0.416868744933624,2
+mfcc2_sma3_stddevNorm,mfcc2 CV,0.6971923189745356,0.3276201788929435,2
+slopeV0-500_sma3nz_stddevNorm,slopeV0-500 CV,0.6331909393669327,0.16781320772433683,2
+mfcc2V_sma3nz_stddevNorm,mfcc2V CV,0.6319062315606251,0.2478920850907727,2
+mfcc3_sma3_stddevNorm,mfcc3 CV,0.2858284615183588,0.1638598330001378,2

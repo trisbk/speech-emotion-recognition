@@ -1,0 +1,15 @@
+file,speaker,true,stage1,runner_up,gap,pair,cascade,fixed,broken
+happiness/h05 (1).wav,1,happiness,happiness,anger,0.042019450461424246,anger/happiness,happiness,False,False
+happiness/h14 (1).wav,1,happiness,happiness,anger,0.09879595095784349,anger/happiness,happiness,False,False
+sadness/s18 (1).wav,1,sadness,happiness,disgust,0.007540766520652276,disgust/happiness,disgust,False,False
+sadness/s10 (1).wav,1,sadness,sadness,fear,0.025820218992828214,fear/sadness,sadness,False,False
+fear/f14 (3).wav,3,fear,anger,sadness,0.028414399828877945,anger/sadness,sadness,False,False
+happiness/h12 (3).wav,3,happiness,happiness,disgust,0.07191526196614467,disgust/happiness,disgust,False,True
+fear/f02 (3).wav,3,fear,sadness,fear,0.042936998699318996,fear/sadness,fear,True,False
+sadness/s13 (4).wav,4,sadness,sadness,fear,0.052226048321776686,fear/sadness,sadness,False,False
+sadness/s10 (5).wav,5,sadness,sadness,fear,0.07110261333050388,fear/sadness,sadness,False,False
+fear/f11 (6).wav,6,fear,fear,disgust,0.053441414555432665,disgust/fear,disgust,False,True
+happiness/h14 (6).wav,6,happiness,disgust,happiness,0.020365307459788318,disgust/happiness,disgust,False,False
+happiness/h18 (6).wav,6,happiness,disgust,happiness,0.06669824406732439,disgust/happiness,disgust,False,False
+happiness/h12 (6).wav,6,happiness,fear,happiness,0.002450013246064975,fear/happiness,fear,False,False
+sadness/s11 (6).wav,6,sadness,fear,sadness,0.044998513115327654,fear/sadness,sadness,True,False

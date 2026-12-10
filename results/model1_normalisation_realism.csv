@@ -1,0 +1,5 @@
+version,evaluated clips,accuracy
+per-speaker normalisation (all clips of the speaker),604,0.6026490066225165
+"same, scored only on the clips used by the calibration version",484,0.6012396694214877
+no per-speaker normalisation,604,0.478476821192053
+test speaker normalised with 20 unlabelled calibration clips,484,0.5661157024793388

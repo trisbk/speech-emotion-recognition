@@ -1,0 +1,80 @@
+{
+  "results": {
+    "Model 1: eGeMAPS + ANOVA + LR": {
+      "model": "Model 1: eGeMAPS + ANOVA + LR",
+      "accuracy": 0.6026490066225165,
+      "macro_f1": 0.5989974052163767,
+      "F1 anger": 0.6692913385826772,
+      "F1 disgust": 0.35714285714285715,
+      "F1 fear": 0.6446280991735537,
+      "F1 happiness": 0.532258064516129,
+      "F1 sadness": 0.7916666666666666,
+      "acc speaker 1": 0.57,
+      "acc speaker 2": 0.68,
+      "acc speaker 3": 0.6530612244897959,
+      "acc speaker 4": 0.6161616161616161,
+      "acc speaker 5": 0.4392523364485981,
+      "acc speaker 6": 0.67
+    },
+    "Model 2: eGeMAPS cascade": {
+      "model": "Model 2: eGeMAPS cascade",
+      "accuracy": 0.6192052980132451,
+      "macro_f1": 0.6132149311989894,
+      "F1 anger": 0.6929133858267716,
+      "F1 disgust": 0.3561643835616438,
+      "F1 fear": 0.6556016597510373,
+      "F1 happiness": 0.5483870967741935,
+      "F1 sadness": 0.8130081300813008,
+      "acc speaker 1": 0.53,
+      "acc speaker 2": 0.72,
+      "acc speaker 3": 0.673469387755102,
+      "acc speaker 4": 0.6565656565656566,
+      "acc speaker 5": 0.4672897196261682,
+      "acc speaker 6": 0.68
+    },
+    "Model 3 stage 1 only: WavLM + LR": {
+      "model": "Model 3 stage 1 only: WavLM + LR",
+      "accuracy": 0.8940397350993378,
+      "macro_f1": 0.8932777932243023,
+      "F1 anger": 0.9435483870967742,
+      "F1 disgust": 0.8888888888888888,
+      "F1 fear": 0.8677685950413223,
+      "F1 happiness": 0.8240343347639485,
+      "F1 sadness": 0.9421487603305785,
+      "acc speaker 1": 0.78,
+      "acc speaker 2": 0.92,
+      "acc speaker 3": 0.8979591836734694,
+      "acc speaker 4": 0.9595959595959596,
+      "acc speaker 5": 0.897196261682243,
+      "acc speaker 6": 0.91
+    },
+    "Model 3: WavLM cascade": {
+      "model": "Model 3: WavLM cascade",
+      "accuracy": 0.8940397350993378,
+      "macro_f1": 0.8931598752540474,
+      "F1 anger": 0.9473684210526315,
+      "F1 disgust": 0.8780487804878049,
+      "F1 fear": 0.8713692946058091,
+      "F1 happiness": 0.8225108225108225,
+      "F1 sadness": 0.9465020576131687,
+      "acc speaker 1": 0.78,
+      "acc speaker 2": 0.92,
+      "acc speaker 3": 0.8979591836734694,
+      "acc speaker 4": 0.9595959595959596,
+      "acc speaker 5": 0.897196261682243,
+      "acc speaker 6": 0.91
+    }
+  },
+  "headroom": {
+    "Model 2": {
+      "errors": 240,
+      "runner_up_true": 121,
+      "within_margin": 25
+    },
+    "Model 3": {
+      "errors": 64,
+      "runner_up_true": 52,
+      "within_margin": 5
+    }
+  }
+}
